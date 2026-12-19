@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Available Cars | LUXEDRIVE MOTORS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                LUXEDRIVE <span>MOTORS</span>
+            </a>
+
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">About Us</a></li>
+
+                <li class="dropdown">
+                    <a href="cars.html" class="active">Cars ▾</a>
+
+                    <ul class="dropdown-menu">
+                        <li><a href="cars.html">Available Cars</a></li>
+                        <li><a href="arrivals.html">New Arrivals</a></li>
+                        <li><a href="brands.html">Car Brands</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="services.html">Services ▾</a>
+
+                    <ul class="dropdown-menu">
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="finance.html">Car Financing</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="testimonials.html">Testimonials</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+                <li class="dropdown">
+                    <a href="#">More ▾</a>
+
+                    <ul class="dropdown-menu">
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="support.html">Support</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- PAGE HERO -->
+    <section class="cars-hero">
+
+        <div class="cars-hero-content">
+
+            <p class="section-subtitle">EXPLORE OUR COLLECTION</p>
+
+            <h1>Find Your <span>Perfect Drive.</span></h1>
+
+            <p>
+                Discover exceptional vehicles that combine luxury,
+                performance, comfort and style.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CAR SEARCH -->
+    <section class="car-search-section">
+
+        <div class="section-heading">
+
+            <p class="section-subtitle">YOUR DREAM CAR AWAITS</p>
+
+            <h2>Find Your Next Car</h2>
+
+        </div>
+
+        <div class="car-search">
+
+            <select id="carMake">
+                <option value="">All Makes</option>
+                <option value="Toyota">Toyota</option>
+                <option value="Mercedes-Benz">Mercedes-Benz</option>
+                <option value="BMW">BMW</option>
+                <option value="Lexus">Lexus</option>
+                <option value="Range Rover">Range Rover</option>
+                <option value="Audi">Audi</option>
+                <option value="Aston Martin">Aston Martin</option>
+                <option value="Bentley">Bentley</option>
+                <option value="Bugatti">Bugatti</option>
+                <option value="Cadillac">Cadillac</option>
+                <option value="Ferrari">Ferrari</option>
+                <option value="Infiniti">Infiniti</option>
+                <option value="Lamborghini">Lamborghini</option>
+                <option value="Land Rover">Land Rover</option>
+                <option value="Maserati">Maserati</option>
+                <option value="Mazda">Mazda</option>
+                <option value="Maybach">Maybach</option>
+                <option value="McLaren">McLaren</option>
+                <option value="Rolls-Royce">Rolls-Royce</option>
+                <option value="Tesla">Tesla</option>
+                <option value="Porsche">Porsche</option>
+            </select>
+
+
+            <select id="carPrice">
+                <option value="">Any Price</option>
+                <option value="20000000">Under ₦20 Million</option>
+                <option value="50000000">Under ₦50 Million</option>
+                <option value="100000000">Under ₦100 Million</option>
+                <option value="200000000">Under ₦200 Million</option>
+            </select>
+
+
+            <button class="btn" onclick="searchCars()">SEARCH CARS</button>
+
+        </div>
+
+    </section>
+
+
+    <!-- AVAILABLE CARS -->
+    <section class="available-cars">
+
+        <div class="section-heading">
+
+            <p class="section-subtitle">OUR SHOWROOM</p>
+
+            <h2>Explore Available Cars</h2>
+
+        </div>
+
+
+        <div class="cars-grid">
+
+
+            <!-- CAR 1 -->
+            <div class="car-card"
+                 data-make="Porsche"
+                 data-price="45000000">
+
+                <img src="porsche911.jpg"
+                     alt="Porsche 911">
+
+                <div class="car-info">
+
+                    <span class="car-tag">FEATURED</span>
+
+                    <h3>Porsche 911</h3>
+
+                    <p>Luxury Sports Car</p>
+
+                    <div class="car-bottom">
+
+                        <h4>₦45,000,000</h4>
+
+                        <a href="details.html" class="view-btn">View Details</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CAR 2 -->
+            <div class="car-card"
+                 data-make="BMW"
+                 data-price="35000000">
+
+                <img src="bmw.jpg"
+                     alt="BMW Luxury Car">
+
+                <div class="car-info">
+
+                    <span class="car-tag">POPULAR</span>
+
+                    <h3>BMW 5 Series</h3>
+
+                    <p>Luxury Executive Sedan</p>
+
+                    <div class="car-bottom">
+
+                        <h4>₦35,000,000</h4>
+
+                        <a href="details.html" class="view-btn">View Details</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CAR 3 -->
+            <div class="car-card"
+                 data-make="Range Rover"
+                 data-price="55000000">
+
+                <img src="rangerover.jpg"
+                     alt="Range Rover">
+
+                <div class="car-info">
+
+                    <span class="car-tag">PREMIUM</span>
+
+                    <h3>Range Rover Sport</h3>
+
+                    <p>Luxury SUV</p>
+
+                    <div class="car-bottom">
+
+                        <h4>₦55,000,000</h4>
+
+                        <a href="details.html" class="view-btn">View Details</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CAR 4 -->
+            <div class="car-card"
+                 data-make="Mercedes-Benz"
+                 data-price="42000000">
+
+                <img src="mercedesbenz.jpg"
+                     alt="Mercedes-Benz">
+
+                <div class="car-info">
+
+                    <span class="car-tag">LUXURY</span>
+
+                    <h3>Mercedes-Benz E-Class</h3>
+
+                    <p>Premium Executive Sedan</p>
+
+                    <div class="car-bottom">
+
+                        <h4>₦42,000,000</h4>
+
+                        <a href="details.html" class="view-btn">View Details</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CAR 5 -->
+            <div class="car-card"
+                 data-make="Lexus"
+                 data-price="38000000">
+
+                <img src="lexus.jpg"
+                     alt="Lexus">
+
+                <div class="car-info">
+
+                    <span class="car-tag">AVAILABLE</span>
+
+                    <h3>Lexus RX 350</h3>
+
+                    <p>Luxury Crossover SUV</p>
+
+                    <div class="car-bottom">
+
+                        <h4>₦38,000,000</h4>
+
+                        <a href="details.html" class="view-btn">View Details</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CAR 6 -->
+            <div class="car-card"
+                 data-make="Tesla"
+                 data-price="48000000">
+
+                <img src="tesla.jpg"
+                     alt="Tesla">
+
+                <div class="car-info">
+
+                    <span class="car-tag">ELECTRIC</span>
+
+                    <h3>Tesla Model S</h3>
+
+                    <p>Premium Electric Sedan</p>
+
+                    <div class="car-bottom">
+
+                        <h4>₦48,000,000</h4>
+
+                        <a href="details.html" class="view-btn">View Details</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+    <section class="about-cta">
+
+        <p class="section-subtitle">LET'S GET YOU MOVING</p>
+
+        <h2>Your Dream Car Is Waiting.</h2>
+
+        <p>Contact our team and let us help you find the right vehicle.</p>
+
+        <a href="contact.html" class="btn">CONTACT US</a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+
+                <h2>LUXEDRIVE <span>MOTORS</span></h2>
+
+                <p>
+                    Luxury. Performance. Excellence.
+                    Your destination for exceptional automobiles.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="cars.html">Available Cars</a>
+                <a href="services.html">Our Services</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Contact Information</h3>
+
+                <p>📍 Enugu, Nigeria</p>
+                <p>📞 +234 903 083 6772</p>
+                <p>✉ edehmatilda33@gmail.com </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 LUXEDRIVE MOTORS.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

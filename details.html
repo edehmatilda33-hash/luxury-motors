@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Car Details | LUXEDRIVE MOTORS</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                LUXEDRIVE <span>MOTORS</span>
+            </a>
+
+            <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">About Us</a></li>
+
+                <li class="dropdown">
+                    <a href="cars.html" class="active">Cars ▾</a>
+
+                    <ul class="dropdown-menu">
+                        <li><a href="cars.html">Available Cars</a></li>
+                        <li><a href="arrivals.html">New Arrivals</a></li>
+                        <li><a href="brands.html">Car Brands</a></li>
+                    </ul>
+                </li>
+
+                <li class="dropdown">
+                    <a href="services.html">Services ▾</a>
+
+                    <ul class="dropdown-menu">
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="finance.html">Car Financing</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="testimonials.html">Testimonials</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+                <li class="dropdown">
+                    <a href="#">More ▾</a>
+
+                    <ul class="dropdown-menu">
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="support.html">Support</a></li>
+                    </ul>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- PAGE HEADING -->
+    <section class="details-heading">
+
+        <p class="section-subtitle">LUXURY AUTOMOBILE COLLECTION</p>
+
+        <h1>Vehicle <span>Details</span></h1>
+
+        <p>Explore the features, comfort and performance of your dream car.</p>
+
+    </section>
+
+    <!-- CAR DETAILS -->
+    <section class="car-details-section">
+
+        <div class="details-container">
+
+            <!-- CAR IMAGE -->
+            <div class="details-image">
+
+                <img id="carImage" src="" alt="Luxury Vehicle">
+
+                <span class="details-tag">FEATURED VEHICLE</span>
+
+            </div>
+
+
+            <!-- CAR INFORMATION -->
+            <div class="details-info">
+
+                <p class="section-subtitle" id="carBrand"></p>
+
+                <h2 id="carName"></h2>
+
+                <h3 class="details-price" id="carPrice"></h3>
+
+                <p class="details-description" id="carDescription"></p>
+
+
+            <!-- SPECIFICATIONS -->
+            <div class="specifications">
+
+                <div class="spec-item">
+                    <span>Brand</span>
+                    <strong id="carBrandSpec"></strong>
+                </div>
+
+                <div class="spec-item">
+                    <span>Model</span>
+                    <strong id="carModel"></strong>
+                </div>
+
+                <div class="spec-item">
+                    <span>Year</span>
+                    <strong id="carYear"></strong>
+                </div>
+
+                <div class="spec-item">
+                    <span>Transmission</span>
+                    <strong id="carTransmission"></strong>
+                </div>
+
+                <div class="spec-item">
+                    <span>Fuel Type</span>
+                    <strong id="carFuel"></strong>
+                </div>
+
+                <div class="spec-item">
+                    <span>Body Type</span>
+                    <strong id="carBody"></strong>
+                </div>
+
+                <div class="spec-item">
+                    <span>Condition</span>
+                    <strong id="carCondition"></strong>
+                </div>
+
+                <div class="spec-item">
+                    <span>Availability</span>
+                    <strong id="carAvailability"></strong>
+                </div>
+
+            </div>
+
+
+            <!-- ENQUIRY BUTTONS -->
+            <div class="details-buttons">
+
+                <a id="whatsappButton"
+                   href="#"
+                   class="btn"
+                   target="_blank"
+                   rel="noopener">
+
+                    ENQUIRE ON WHATSAPP
+
+                </a>
+
+                <a href="contact.html" class="contact-btn">
+                    CONTACT US
+                </a>
+
+            </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+    <section class="details-benefits">
+
+        <div class="section-heading">
+
+            <p class="section-subtitle">THE LUXEDRIVE EXPERIENCE</p>
+
+            <h2>Why Choose Us?</h2>
+
+        </div>
+
+
+        <div class="benefits-container">
+
+            <div class="benefit-card">
+                <h3>✦ Quality Selection</h3>
+                <p>Explore a collection of carefully selected vehicles.</p>
+            </div>
+
+            <div class="benefit-card">
+                <h3>✦ Customer Support</h3>
+                <p>Our team is available to assist with your enquiries.</p>
+            </div>
+
+            <div class="benefit-card">
+                <h3>✦ Professional Service</h3>
+                <p>We aim to make your car-shopping experience smooth.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+    <section class="about-cta">
+
+        <p class="section-subtitle">YOUR NEXT DRIVE STARTS HERE</p>
+
+        <h2>Discover More Exceptional Cars.</h2>
+
+        <p>Explore our collection and find a vehicle that suits your lifestyle.</p>
+
+        <a href="cars.html" class="btn">VIEW AVAILABLE CARS</a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-about">
+
+                <h2>LUXEDRIVE <span>MOTORS</span></h2>
+
+                <p>
+                    Luxury. Performance. Excellence.
+                    Your destination for exceptional automobiles.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="cars.html">Available Cars</a>
+                <a href="services.html">Our Services</a>
+                <a href="contact.html">Contact Us</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Contact Information</h3>
+
+                <p>📍 Enugu, Nigeria</p>
+                <p>📞 +234 903 083 6772</p>
+                <p>✉ edehmatilda33@gmail.com </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 LUXEDRIVE MOTORS.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+    <script>
+
+// =================================
+// LUXEDRIVE MOTORS - CAR DATABASE
+// =================================
+
+const cars = {
+
+    // 1. BENTLEY
+    bentley: {
+
+        brand: "BENTLEY COLLECTION",
+        name: "Bentley Continental GTC 2026",
+        price: "Contact for Price",
+
+        description: "Experience the ultimate blend of open-top luxury, timeless elegance and exhilarating performance. The 2026 Bentley Continental GTC delivers exceptional craftsmanship, sophisticated styling and an unforgettable driving experience.",
+
+        image: "Bentley.jpg",
+        model: "Continental GTC",
+        year: "2026",
+        transmission: "Automatic",
+        fuel: "Petrol / Hybrid",
+        body: "Convertible",
+        condition: "To Be Confirmed",
+        availability: "Contact Us"
+    },
+
+
+    // 2. LAMBORGHINI
+    lamborghini: {
+
+        brand: "LAMBORGHINI COLLECTION",
+        name: "Lamborghini",
+        price: "Contact for Price",
+
+        description: "Experience extraordinary automotive excellence with bold Italian styling, breathtaking performance and cutting-edge engineering. A true masterpiece designed to command attention wherever it goes.",
+
+        image: "Lamborghini.jpg",
+        model: "Lamborghini Collection",
+        year: "To Be Confirmed",
+        transmission: "Automatic",
+        fuel: "Petrol / Hybrid",
+        body: "Sports Car / SUV",
+        condition: "To Be Confirmed",
+        availability: "Contact Us"
+    },
+
+
+    // 3. BUGATTI
+    bugatti: {
+
+        brand: "BUGATTI COLLECTION",
+        name: "Bugatti",
+        price: "Contact for Price",
+
+        description: "Discover the extraordinary world of Bugatti, where unmatched craftsmanship meets exceptional engineering. Experience breathtaking performance, exclusive luxury and timeless automotive sophistication.",
+
+        image: "Bugatti.jpg",
+        model: "Bugatti Collection",
+        year: "To Be Confirmed",
+        transmission: "Automatic",
+        fuel: "Petrol",
+        body: "Hypercar",
+        condition: "To Be Confirmed",
+        availability: "Contact Us"
+    },
+
+
+    // 4. MERCEDES-BENZ
+    mercedes: {
+
+        brand: "MERCEDES-BENZ COLLECTION",
+        name: "Mercedes-Benz",
+        price: "Contact for Price",
+
+        description: "Discover the perfect harmony of luxury, innovation and performance. With elegant styling, advanced technology and exceptional comfort, Mercedes-Benz makes every journey remarkable.",
+
+        image: "Mercedes-Benz.jpg",
+        model: "Mercedes-Benz Collection",
+        year: "To Be Confirmed",
+        transmission: "Automatic",
+        fuel: "Petrol / Diesel / Hybrid",
+        body: "Sedan / SUV / Coupe",
+        condition: "To Be Confirmed",
+        availability: "Contact Us"
+    },
+
+
+    // 5. TESLA ROADSTER
+    tesla: {
+
+        brand: "TESLA COLLECTION",
+        name: "Tesla Roadster",
+        price: "Contact for Price",
+
+        description: "Step into the future of electric performance with the Tesla Roadster. Featuring futuristic styling, innovative technology and an exciting all-electric driving experience.",
+
+        image: "Tesla.jpg",
+        model: "Roadster",
+        year: "To Be Confirmed",
+        transmission: "Single-speed",
+        fuel: "Electric",
+        body: "Electric Sports Car",
+        condition: "To Be Confirmed",
+        availability: "Contact Us"
+    },
+
+
+    // 6. CADILLAC
+    cadillac: {
+
+        brand: "CADILLAC COLLECTION",
+        name: "Cadillac",
+        price: "Contact for Price",
+
+        description: "Make a statement with Cadillac's distinctive American luxury. Combining bold design, refined interiors and advanced technology, it delivers comfort and sophistication in every journey.",
+
+        image: "Cadillac.jpg",
+        model: "Cadillac Collection",
+        year: "To Be Confirmed",
+        transmission: "Automatic",
+        fuel: "Petrol / Electric",
+        body: "Sedan / SUV",
+        condition: "To Be Confirmed",
+        availability: "Contact Us"
+    },
+
+
+    // 7. MERCEDES-MAYBACH
+    maybach: {
+
+        brand: "MERCEDES-MAYBACH COLLECTION",
+        name: "Mercedes-Maybach S-Class 2024",
+        price: "Contact for Price",
+
+        description: "Experience the pinnacle of automotive luxury with the 2024 Mercedes-Maybach S-Class. Featuring exquisite craftsmanship, exceptional rear-seat comfort, sophisticated technology and an elegant design that defines prestige.",
+
+        image: "Maybach.jpg",
+        model: "S-Class",
+        year: "2024",
+        transmission: "Automatic",
+        fuel: "Petrol / Hybrid",
+        body: "Luxury Sedan",
+        condition: "To Be Confirmed",
+        availability: "Contact Us"
+    }
+
+};
+
+
+// =================================
+// GET SELECTED VEHICLE
+// =================================
+
+const urlParams = new URLSearchParams(window.location.search);
+
+const selectedCar = urlParams.get("car");
+
+const car = cars[selectedCar];
+
+
+// =================================
+// DISPLAY VEHICLE INFORMATION
+// =================================
+
+if (car) {
+
+    document.getElementById("carBrand").textContent = car.brand;
+
+    document.getElementById("carName").textContent = car.name;
+
+    document.getElementById("carPrice").textContent = car.price;
+
+    document.getElementById("carDescription").textContent = car.description;
+
+    document.getElementById("carImage").src = car.image;
+
+    document.getElementById("carImage").alt = car.name;
+
+    document.getElementById("carBrandSpec").textContent = car.brand;
+
+    document.getElementById("carModel").textContent = car.model;
+
+    document.getElementById("carYear").textContent = car.year;
+
+    document.getElementById("carTransmission").textContent = car.transmission;
+
+    document.getElementById("carFuel").textContent = car.fuel;
+
+    document.getElementById("carBody").textContent = car.body;
+
+    document.getElementById("carCondition").textContent = car.condition;
+
+    document.getElementById("carAvailability").textContent = car.availability;
+
+
+    // WHATSAPP ENQUIRY
+
+    const message = `Hello LUXEDRIVE MOTORS, I am interested in the ${car.name}. Please provide more information.`;
+
+    document.getElementById("whatsappButton").href =
+        "https://wa.me/2349030836772?text=" + encodeURIComponent(message);
+
+
+    // UPDATE PAGE TITLE
+
+    document.title = car.name + " | LUXEDRIVE MOTORS";
+
+}
+
+
+// =================================
+// VEHICLE NOT FOUND
+// =================================
+
+else {
+
+    document.querySelector(".car-details-section").innerHTML =
+
+        "<div class='section-heading'>" +
+        "<h2>Vehicle Not Found</h2>" +
+        "<p>Please return to our available cars page.</p>" +
+        "<a href='cars.html' class='btn'>VIEW AVAILABLE CARS</a>" +
+        "</div>";
+
+}
+
+</script> 
+
+    <script src="script.js"></script>
+
+</body>
+</html>

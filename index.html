@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LUXEDRIVE MOTORS | Luxury Cars</title>
+
+    <meta name="description"
+    content="Discover premium luxury vehicles at Luxedrive Motors. Explore our exclusive collection of luxury and performance cars.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+<!-- NAVIGATION -->
+
+<header>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">LM</span>
+
+            <span>
+                LUXEDRIVE
+                <small>MOTORS</small>
+            </span>
+        </a>
+                
+            </div>
+        <div class="nav-links" id="navLinks">
+
+            <a href="index.html" class="active">Home</a>
+
+            <a href="about.html">About Us</a>
+
+
+            <div class="dropdown">
+
+                <a href="cars.html">
+                    Cars <i class="fas fa-chevron-down"></i>
+                </a>
+
+                <div class="dropdown-menu">
+
+                    <a href="cars.html">Available Cars</a>
+
+                    <a href="arrivals.html">New Arrivals</a>
+
+                    <a href="brands.html">Car Brands</a>
+
+                </div>
+
+            </div>
+
+
+            <div class="dropdown">
+
+                <a href="services.html">
+                    Services <i class="fas fa-chevron-down"></i>
+                </a>
+
+                <div class="dropdown-menu">
+
+                    <a href="services.html">Our Services</a>
+
+                    <a href="finance.html">Car Financing</a>
+
+                </div>
+
+            </div>
+
+
+            <a href="testimonials.html">Testimonials</a>
+
+            <a href="contact.html">Contact</a>
+
+
+            <div class="dropdown">
+
+                <a href="#">
+                    More <i class="fas fa-chevron-down"></i>
+                </a>
+
+                <div class="dropdown-menu">
+
+                    <a href="privacy.html">Privacy Policy</a>
+
+                    <a href="terms.html">Terms & Conditions</a>
+
+                    <a href="support.html">Support</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <p class="welcome">
+            WELCOME TO LUXEDRIVE MOTORS
+        </p>
+
+        <h1>
+            Drive Your
+            <span>Dream Car</span>
+        </h1>
+
+        <h3>
+            Luxury. Performance. Excellence.
+        </h3>
+
+        <p class="hero-text">
+            Explore our premium collection of luxury
+            and performance vehicles, designed for
+            those who expect more.
+        </p>
+
+        <a href="cars.html" class="btn">
+            Browse Our Cars
+            <i class="fas fa-arrow-right"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- CAR SEARCH -->
+
+<section class="search-section">
+
+    <input
+    type="text"
+    placeholder="Search for a car..."
+    id="carSearch">
+
+    <select id="carMake">
+    <option value="">All Makes</option>
+    <option value="Toyota">Toyota</option>
+    <option value="Mercedes-Benz">Mercedes-Benz</option>
+    <option value="BMW">BMW</option>
+    <option value="Lexus">Lexus</option>
+    <option value="Range Rover">Range Rover</option>
+    <option value="Audi">Audi</option>
+    <option value="Aston Martin">Aston Martin</option>
+    <option value="Bentley">Bentley</option>
+    <option value="Bugatti">Bugatti</option>
+    <option value="Cadillac">Cadillac</option>
+    <option value="Ferrari">Ferrari</option>
+    <option value="Infiniti">Infiniti</option>
+    <option value="Lamborghini">Lamborghini</option>
+    <option value="Land Rover">Land Rover</option>
+    <option value="Maserati">Maserati</option>
+    <option value="Mazda">Mazda</option>
+    <option value="Maybach">Maybach</option>
+    <option value="McLaren">McLaren</option>
+    <option value="Rolls-Royce">Rolls-Royce</option>
+    <option value="Tesla">Tesla</option>
+    <option value="Porsche">Porsche</option>
+</select>
+
+    <select id="carPrice">
+        <option value="">All Prices</option>
+        <option>Below ₦20 Million</option>
+        <option>₦20M - ₦50M</option>
+        <option>₦50M - ₦100M</option>
+        <option>Above ₦100 Million</option>
+    </select>
+
+    <button onclick="searchCars()">
+        Search <i class="fas fa-arrow-right"></i>
+    </button>
+
+</section>
+
+
+<!-- BENEFITS -->
+
+<section class="benefits">
+
+    <div>
+        <i class="fas fa-gem"></i>
+        <h4>Premium Quality</h4>
+        <p>Exceptional vehicles</p>
+    </div>
+
+    <div>
+        <i class="fas fa-shield-halved"></i>
+        <h4>Trusted Dealership</h4>
+        <p>Quality you can trust</p>
+    </div>
+
+    <div>
+        <i class="fas fa-screwdriver-wrench"></i>
+        <h4>Expert Maintenance</h4>
+        <p>Professional assistance</p>
+    </div>
+
+    <div>
+        <i class="fas fa-handshake"></i>
+        <h4>Flexible Financing</h4>
+        <p>Convenient options</p>
+    </div>
+
+</section>
+
+
+<!-- FEATURED VEHICLES -->
+
+<section class="featured">
+
+    <div class="section-heading">
+
+        <p>OUR COLLECTION</p>
+
+        <h2>Featured <span>Vehicles</span></h2>
+
+        <p>
+            Discover exceptional vehicles selected
+            for quality, comfort and performance.
+        </p>
+
+    </div>
+
+
+    <div class="car-container">
+
+
+        <div class="car-card" data-make="Porsche" data-price="45000000">
+
+            <img src="porsche.jpg"
+            alt="Luxury Porsche">
+
+            <div class="car-info">
+
+                <h3>Porsche 911</h3>
+
+                <p>Luxury Sports Car</p>
+
+                <div class="car-bottom">
+                    <span>Contact for price</span>
+                    <a href="details.html">
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="car-card" data-make="BMW" data-price="35000000">
+
+            <img src="BMW series.jpg"
+            alt="BMW luxury vehicle">
+
+            <div class="car-info">
+
+                <h3>BMW Series</h3>
+
+                <p>Premium Performance</p>
+
+                <div class="car-bottom">
+                    <span>Contact for price</span>
+                    <a href="details.html">
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="car-card" data-make="Range Rover" data-price="55000000">
+
+            <img src="range rover.jpg"
+            alt="Luxury SUV">
+
+            <div class="car-info">
+
+                <h3>Range Rover</h3>
+
+                <p>Luxury SUV</p>
+
+                <div class="car-bottom">
+                    <span>Contact for price</span>
+                    <a href="details.html">
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+    <a href="cars.html" class="outline-btn">
+        View All Cars
+    </a>
+
+</section>
+
+
+<!-- PROMOTIONAL BANNER -->
+
+<section class="promo">
+
+    <div class="promo-content">
+
+        <p>THE LUXEDRIVE EXPERIENCE</p>
+
+        <h2>
+            Luxury Is Not Just A Choice.
+            <span>It's A Lifestyle.</span>
+        </h2>
+
+        <a href="cars.html" class="btn">
+            Explore Collection
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT PREVIEW -->
+
+<section class="about-preview">
+
+    <div class="about-text">
+
+        <p>ABOUT LUXEDRIVE</p>
+
+        <h2>
+            Driving Excellence,
+            <span>Delivering Luxury.</span>
+        </h2>
+
+        <p>
+            At Luxedrive Motors, we bring together
+            exceptional vehicles, outstanding
+            customer service and a passion for
+            automotive excellence.
+        </p>
+
+        <a href="about.html" class="btn">
+            Discover Our Story
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- TESTIMONIALS -->
+
+<section class="testimonials">
+
+    <div class="section-heading">
+
+        <p>CLIENT EXPERIENCES</p>
+
+        <h2>What Our Customers Say</h2>
+
+    </div>
+
+
+    <div class="review-card">
+
+        <i class="fas fa-quote-left"></i>
+
+        <p>
+            An excellent experience from start
+            to finish. The team made the entire
+            process smooth and professional.
+        </p>
+
+        <h4>Verified Customer</h4>
+
+        <span>Luxedrive Motors Client</span>
+
+    </div>
+
+</section>
+
+
+<!-- NEWSLETTER -->
+
+<section class="newsletter">
+
+    <h2>Stay Ahead of the Drive</h2>
+
+    <p>
+        Subscribe to receive updates on new arrivals
+        and exclusive offers.
+    </p>
+
+    <form onsubmit="subscribe(event)">
+
+        <input type="email"
+        placeholder="Enter your email address"
+        required>
+
+        <button type="submit">Subscribe</button>
+
+    </form>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <div>
+
+            <h2>LUXEDRIVE MOTORS</h2>
+
+            <p>
+                Luxury. Performance. Excellence.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <a href="about.html">About Us</a>
+
+            <a href="cars.html">Available Cars</a>
+
+            <a href="services.html">Our Services</a>
+
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>Customer Support</h3>
+
+            <a href="faq.html">FAQ</a>
+
+            <a href="support.html">Support</a>
+
+            <a href="privacy.html">Privacy Policy</a>
+
+            <a href="terms.html">Terms & Conditions</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>Contact Us</h3>
+
+            <p>+234 903 083 6772</p>
+
+            <p>Enugu, Nigeria</p>
+
+            <p>edehmatilda33@gmail.com </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        <p>
+            &copy; 2026 LUXEDRIVE MOTORS.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
